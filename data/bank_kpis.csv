@@ -1,0 +1,14 @@
+bank,year,revenue_eur_m,net_income_group_share_eur_m,cet1_pct,cost_income_pct,rote_pct,source_document,data_notes
+BNP Paribas,2021,46235,9488.0,12.9,,,BNP Paribas investor key figures,"Reported Group revenue, net income Group share and CET1."
+BNP Paribas,2022,50419,10196.0,12.3,,,BNP Paribas investor key figures,Reported Group values.
+BNP Paribas,2023,45874,10975.0,13.2,67.5,,BNP Paribas 2024 URD,Reported 2023 figures. Distributable 2023 figures differ; reported basis retained.
+BNP Paribas,2024,48831,11688.0,12.9,61.8,,BNP Paribas 2024 URD,Reported Group values; cost/income published.
+BNP Paribas,2025,51223,12225.0,12.6,61.2,11.6,BNP Paribas 2025 URD,Reported Group values; ROTE 11.6%.
+Société Générale,2021,25798,5641.0,13.7,68.2,11.7,Société Générale 2024 URD / 2026 AGM brochure,"Published consolidated Group figures, pre-IFRS 17 basis (2022 onwards restated under IFRS 17)."
+Société Générale,2022,27155,1825.0,13.5,66.3,2.5,Société Générale 2024 URD / 2026 AGM brochure,"IFRS 17 restated figures (originally published: revenue 28,059, net income 2,018). Includes Russia disposal accounting impact; do not substitute underlying net income."
+Société Générale,2023,25104,2493.0,13.1,73.8,4.2,Société Générale 2023 results / 2026 AGM brochure,Published consolidated Group figures.
+Société Générale,2024,26788,4200.0,13.3,69.0,6.9,Société Générale 2024 results / 2026 AGM brochure,Published consolidated Group figures.
+Société Générale,2025,27254,6002.0,13.5,63.6,10.2,Société Générale 2025 results / 2026 AGM brochure,"Exact values from the 2025 press release (EUR 27.254bn, EUR 6.002bn). ROTE includes net gains on other assets (9.6% excluding them)."
+Crédit Agricole Group,2023,36492,,,,,Crédit Agricole Group 2024 results (comparative 2023),Published Group revenue. Net income/CET1 not included in this extract pending page-level verification.
+Crédit Agricole Group,2024,38060,8640.0,17.2,59.7,,Crédit Agricole Group 2024 results press release,Group perimeter; net income as published in the 2025 comparatives; cost/income published Group ratio.
+Crédit Agricole Group,2025,39558,8754.0,17.4,59.6,,Crédit Agricole Group 2025 results press release,Group perimeter; phased CET1 17.4% as published on 4 Feb 2026. Do not substitute Crédit Agricole S.A. ROTE/CET1.

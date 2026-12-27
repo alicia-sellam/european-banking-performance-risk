@@ -1,45 +1,45 @@
-# European Banking Performance & Risk
+# Performance et solidité de 3 banques françaises
 
-How have BNP Paribas, Société Générale and Crédit Agricole Group done since 2021? I compared five indicators taken from their own publications: revenue, net income, CET1 ratio, cost/income ratio and ROTE.
+Comment s'en sortent BNP Paribas, Société Générale et le Groupe Crédit Agricole depuis 2021 ? J'ai comparé cinq indicateurs tirés de leurs propres publications : le produit net bancaire, le résultat net, le ratio CET1, le coefficient d'exploitation et le ROTE.
 
-![Net income, Group share](reports/net_income_group_share_eur_m.png)
+![Résultat net part du Groupe](reports/resultat_net_pdg_m_eur.png)
 
-## What I found
+## Ce que j'ai trouvé
 
-- **BNP Paribas** grew its net income every year, from €9.5bn in 2021 to €12.2bn in 2025. It is the largest of the three, with €51.2bn of revenue in 2025.
-- **Société Générale** had a bad 2022: €1.8bn of net income, hit by its exit from Russia. It then rebuilt, reaching a record €6.0bn in 2025. Its cost/income ratio fell from 73.8% in 2023 to 63.6% in 2025, the biggest improvement in the panel.
-- **Crédit Agricole Group** has by far the most capital: a CET1 ratio of 17.4% at end-2025, against 12.6% for BNP Paribas and 13.5% for Société Générale.
+- **BNP Paribas** a augmenté son résultat net chaque année, de 9,5 Md€ en 2021 à 12,2 Md€ en 2025. C'est la plus grosse des trois, avec 51,2 Md€ de produit net bancaire en 2025.
+- **Société Générale** a eu une mauvaise année 2022 : 1,8 Md€ de résultat net, plombé par sa sortie de Russie. Elle est ensuite remontée jusqu'à un record de 6,0 Md€ en 2025. Son coefficient d'exploitation est passé de 73,8 % en 2023 à 63,6 % en 2025 : c'est la plus forte amélioration des trois.
+- **Le Groupe Crédit Agricole** est de loin le plus solide : un ratio CET1 de 17,4 % fin 2025, contre 12,6 % pour BNP Paribas et 13,5 % pour Société Générale.
 
-## Before comparing the banks
+## Avant de comparer les banques
 
-The figures are not always measured the same way, so I did not rank the banks. The main traps:
+Les chiffres ne sont pas toujours calculés de la même façon, donc je n'ai pas fait de classement. Les principaux pièges :
 
-- Société Générale's 2021 figures are on the old accounting basis; 2022 onwards is restated under IFRS 17.
-- For BNP Paribas 2023, I kept the reported figures, not the "distributable" ones the bank also publishes.
-- Société Générale's 2025 ROTE (10.2%) includes gains on asset sales. Without them it is 9.6%.
-- Crédit Agricole **Group** (with the regional banks) is not Crédit Agricole **S.A.** (the listed entity). Their CET1 ratios are very different: 17.4% vs 11.8% in 2025.
+- Les chiffres 2021 de Société Générale sont dans l'ancienne norme comptable ; à partir de 2022, ils sont retraités en IFRS 17.
+- Pour BNP Paribas en 2023, j'ai gardé les chiffres publiés, pas les chiffres « distribuables » que la banque publie aussi.
+- Le ROTE 2025 de Société Générale (10,2 %) inclut des plus-values de cession. Sans elles, il est de 9,6 %.
+- Le **Groupe** Crédit Agricole (avec les caisses régionales) n'est pas Crédit Agricole **S.A.** (l'entité cotée en bourse). Leurs CET1 sont très différents : 17,4 % contre 11,8 % en 2025.
 
-## How the data was handled
+## Comment les données sont traitées
 
-- Every row keeps its source document and a short note.
-- A value I could not verify stays blank. It is never replaced by zero or estimated.
-- Sources are listed in `data/sources.csv`, mostly annual reports and results press releases.
+- Chaque ligne garde sa source et une courte note.
+- Une valeur que je n'ai pas pu vérifier reste vide. Elle n'est jamais remplacée par zéro ni estimée.
+- Les sources sont listées dans `data/sources.csv` : surtout des rapports annuels et des communiqués de résultats.
 
-## Files
+## Fichiers
 
-| File | Content |
+| Fichier | Contenu |
 |---|---|
-| `data/bank_kpis.csv` | 13 bank-year rows with sources and notes |
-| `data/sources.csv` | Source register with links |
-| `src/analysis.py` | Coverage checks and one chart per indicator |
-| `sql/analysis.sql` | Coverage, year-on-year growth, audit of missing values |
-| `notebooks/analysis.ipynb` | Short guided notebook |
-| `banking_analysis.xlsx` | Data, sources, definitions and a dashboard with 5 charts |
-| `executive_report.docx` | 4-page analytical note |
-| `executive_presentation.pptx` | 9-slide presentation |
-| `reports/` | Charts and summary tables |
+| `data/bank_kpis.csv` | 13 lignes banque-année, avec source et note |
+| `data/sources.csv` | Registre des sources, avec les liens |
+| `src/analysis.py` | Contrôle de couverture et un graphique par indicateur |
+| `sql/analysis.sql` | Couverture, croissance annuelle, contrôle des valeurs manquantes |
+| `notebooks/analysis.ipynb` | Notebook guidé |
+| `analyse_banques.xlsx` | Données, sources, définitions et tableau de bord avec 5 graphiques |
+| `rapport_analyse.docx` | Note d'analyse de 4 pages |
+| `presentation.pptx` | Présentation de 9 slides |
+| `reports/` | Graphiques et tableaux de synthèse |
 
-## Run it
+## Lancer le projet
 
 ```bash
 python3 -m venv .venv
@@ -48,10 +48,10 @@ pip install -r requirements.txt
 python src/analysis.py
 ```
 
-## Limits
+## Limites
 
-- Crédit Agricole Group is only covered from 2023, and some 2023 values are still blank.
-- BNP Paribas cost/income for 2021–2022 and ROTE before 2025 are missing.
-- Next step: add page references for each figure, then extend the panel to BPCE and Crédit Mutuel.
+- Le Groupe Crédit Agricole n'est couvert qu'à partir de 2023, et certaines valeurs 2023 sont encore vides.
+- Il manque le coefficient d'exploitation de BNP Paribas en 2021–2022 et son ROTE avant 2025.
+- Suite : ajouter la page source de chaque chiffre, puis élargir à BPCE et au Crédit Mutuel.
 
-Educational project based on public information. Not an investment recommendation.
+Projet personnel à partir d'informations publiques. Ce n'est pas une recommandation d'investissement.

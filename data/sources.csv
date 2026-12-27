@@ -1,12 +1,13 @@
-source,url,coverage
-BNP Paribas investor key figures,https://invest.bnpparibas/en/,"2021–2025 revenue, net income Group share and CET1"
-BNP Paribas 2024 Universal Registration Document,https://reports.invest.bnpparibas/esef/2024/bnpp-2024-12-31-en.html,2024 and 2023 reported consolidated income statement; 2023 reported vs distributable distinction
-BNP Paribas 2025 Universal Registration Document,https://reports.invest.bnpparibas/esef/2025/bnp-2025-12-31-1-en_viewer.html,2025 and comparative financial indicators
-Société Générale 2024 Universal Registration Document,https://www.societegenerale.com/sites/default/files/documents/2024-03/document-enregistrement-universel-2024.pdf,2021–2023 historical results and ratios
-Société Générale 2024 full-year results,https://www.societegenerale.com/en/news/press-release/4th-quarter-and-full-year-2024-results,"2024 revenue, net income, cost/income, cost of risk, ROTE and CET1"
-Société Générale 2025 full-year results,https://www.societegenerale.com/en/news/press-release/4th-quarter-and-full-year-2025-results,"2025 revenue, net income, cost/income, cost of risk and ROTE"
-Société Générale 2026 AGM brochure,https://www.societegenerale.com/sites/default/files/documents/General-meeting/agm-2026-convening-brochure.pdf,"Five-year consolidated CET1, cost/income and ROTE history"
-Crédit Agricole Group 2024 results,https://presse.credit-agricole.com/download-pdf/67a2f1082921cf2b760a7e3f,"2024 Group revenue, phased CET1 (17.2%) and 2023 comparative revenue"
-Crédit Agricole Group 2025 results,https://www.credit-agricole.com/pdfPreview/208647,"2025 Group revenue, net income Group share, cost/income and phased CET1 (17.4%); 2024 comparatives"
-EBA Risk Dashboard,https://www.eba.europa.eu/risk-and-data-analysis/risk-analysis/risk-monitoring/risk-dashboard,European prudential context and banking risk indicators
-Société Générale 2022 results restated (IFRS 17),https://www.societegenerale.com/sites/default/files/documents/2023-05/q4-2022-financial-results-restated-quarterly-series.pdf,2022 figures restated under IFRS 17 / IFRS 9
+source,lien,contenu
+"BNP Paribas, chiffres clés investisseurs",https://invest.bnpparibas/en/,"PNB, résultat net part du Groupe et CET1 2021–2025"
+"BNP Paribas, document d'enregistrement universel 2024",https://reports.invest.bnpparibas/esef/2024/bnpp-2024-12-31-en.html,Compte de résultat consolidé 2024 et 2023 ; distinction publié / distribuable 2023
+"BNP Paribas, document d'enregistrement universel 2025",https://reports.invest.bnpparibas/esef/2025/bnp-2025-12-31-1-en_viewer.html,Indicateurs 2025 et comparatifs
+"Société Générale, document d'enregistrement universel 2024",https://www.societegenerale.com/sites/default/files/documents/2024-03/document-enregistrement-universel-2024.pdf,Résultats et ratios historiques 2021–2023
+"Société Générale, résultats annuels 2024",https://www.societegenerale.com/en/news/press-release/4th-quarter-and-full-year-2024-results,"PNB, résultat net, coefficient d'exploitation, coût du risque, ROTE et CET1 2024"
+"Société Générale, résultats annuels 2025",https://www.societegenerale.com/en/news/press-release/4th-quarter-and-full-year-2025-results,"PNB, résultat net, coefficient d'exploitation, coût du risque et ROTE 2025"
+"Société Générale, brochure de l'AG 2026",https://www.societegenerale.com/sites/default/files/documents/General-meeting/agm-2026-convening-brochure.pdf,"Historique sur 5 ans du CET1, du coefficient d'exploitation et du ROTE"
+"Société Générale, résultats 2022 retraités (IFRS 17)",https://www.societegenerale.com/sites/default/files/documents/2023-05/q4-2022-financial-results-restated-quarterly-series.pdf,Chiffres 2022 retraités en IFRS 17 / IFRS 9
+"Groupe Crédit Agricole, résultats 2024",https://presse.credit-agricole.com/download-pdf/67a2f1082921cf2b760a7e3f,"PNB 2024 du Groupe, CET1 phasé (17,2 %) et PNB 2023 en comparatif"
+"Groupe Crédit Agricole, communiqué résultats 2025",https://www.credit-agricole.com/pdfPreview/208647,"PNB, résultat net part du Groupe, coefficient d'exploitation et CET1 phasé (17,4 %) 2025 ; comparatifs 2024"
+"Groupe Crédit Agricole, résultats 2025 (version investisseurs)",https://invest.credit-agricole.com/system/files/financial_result_documents/208647/CASA_PR_2025-Q4-25.pdf,Compte de résultat 2025 du Groupe et coefficient d'exploitation
+"Autorité bancaire européenne (EBA), Risk Dashboard",https://www.eba.europa.eu/risk-and-data-analysis/risk-analysis/risk-monitoring/risk-dashboard,Contexte prudentiel européen

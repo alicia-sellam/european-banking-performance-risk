@@ -1,33 +1,34 @@
--- Load data/bank_kpis.csv into bank_kpis.
--- SQL standard / PostgreSQL-compatible. NULL means not verified / not disclosed in this extract.
+-- Charger data/bank_kpis.csv dans une table bank_kpis.
+-- SQL standard, compatible PostgreSQL. NULL = valeur non vérifiée ou non publiée.
 
--- 1. Coverage by bank and metric
-SELECT bank, COUNT(*) AS years_in_extract,
-       COUNT(revenue_eur_m) AS revenue_years,
-       COUNT(net_income_group_share_eur_m) AS net_income_years,
-       COUNT(cet1_pct) AS cet1_years,
-       COUNT(cost_income_pct) AS cost_income_years,
-       COUNT(rote_pct) AS rote_years
-FROM bank_kpis GROUP BY bank ORDER BY bank;
+-- 1. Nombre d'années disponibles par banque et par indicateur
+SELECT banque, COUNT(*) AS annees,
+       COUNT(pnb_m_eur) AS annees_pnb,
+       COUNT(resultat_net_pdg_m_eur) AS annees_resultat,
+       COUNT(cet1_pct) AS annees_cet1,
+       COUNT(coef_exploitation_pct) AS annees_coef_exploitation,
+       COUNT(rote_pct) AS annees_rote
+FROM bank_kpis GROUP BY banque ORDER BY banque;
 
--- 2. Revenue growth within each bank; interpret only where consecutive values exist
+-- 2. Croissance annuelle du PNB pour chaque banque
+-- (à lire seulement quand deux années consécutives existent)
 WITH x AS (
- SELECT bank, year, revenue_eur_m,
-        LAG(revenue_eur_m) OVER (PARTITION BY bank ORDER BY year) AS prior_revenue
- FROM bank_kpis
+  SELECT banque, annee, pnb_m_eur,
+         LAG(pnb_m_eur) OVER (PARTITION BY banque ORDER BY annee) AS pnb_annee_precedente
+  FROM bank_kpis
 )
-SELECT bank, year, revenue_eur_m, prior_revenue,
-       CASE WHEN prior_revenue IS NOT NULL AND prior_revenue <> 0
-            THEN ROUND(100.0*(revenue_eur_m/prior_revenue-1),2) END AS growth_pct
-FROM x ORDER BY bank, year;
+SELECT banque, annee, pnb_m_eur, pnb_annee_precedente,
+       CASE WHEN pnb_annee_precedente IS NOT NULL AND pnb_annee_precedente <> 0
+            THEN ROUND(100.0 * (pnb_m_eur / pnb_annee_precedente - 1), 2) END AS croissance_pct
+FROM x ORDER BY banque, annee;
 
--- 3. CET1 and profitability dashboard observations
-SELECT bank, year, cet1_pct, cost_income_pct, rote_pct
-FROM bank_kpis ORDER BY year, bank;
+-- 3. Solidité et rentabilité année par année
+SELECT banque, annee, cet1_pct, coef_exploitation_pct, rote_pct
+FROM bank_kpis ORDER BY annee, banque;
 
--- 4. Audit missing values and source notes
-SELECT bank, year, source_document, data_notes
+-- 4. Lignes avec au moins une valeur manquante, avec leur source et leur note
+SELECT banque, annee, source, notes
 FROM bank_kpis
-WHERE revenue_eur_m IS NULL OR net_income_group_share_eur_m IS NULL
-   OR cet1_pct IS NULL OR cost_income_pct IS NULL OR rote_pct IS NULL
-ORDER BY bank, year;
+WHERE pnb_m_eur IS NULL OR resultat_net_pdg_m_eur IS NULL
+   OR cet1_pct IS NULL OR coef_exploitation_pct IS NULL OR rote_pct IS NULL
+ORDER BY banque, annee;
